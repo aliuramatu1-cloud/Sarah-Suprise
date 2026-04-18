@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Song</title>
+</head>
+<body>
+    <div>
+        <div class="music-container">
+        <h1>A song for you</h1>
+        <h2>Click Me</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/5u4xTa3LR2U?si=_MtN-UkFWMbwwZE-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="nav-buttons">
+    <ul class="G">
+         <li><a href="index.html">Go Back</a></li>
+    </ul>
+    <ul class="N">
+        <li><a href="Wish Letter.html">Next</a></li>
+    </ul>
+    </div>
+</body>
+</html>
+<style>
+    body{
+    background-color: black;
+}
+ul li a {
+    text-decoration: none;
+    border: 2px solid white;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: white;
+    background-color: black;
+    transition: 0.3s;
+}
+ul li a:hover{
+    transform: scale(1.1);
+    background-color: antiquewhite;
+}
+.nav-buttons{
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+}
+.music-container{
+    background-color: #ffc0cb;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 70%;
+    margin: 40px auto;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border: 5px solid white;
+    justify-content: center;
+    margin-top: 100px;
+}
+.music-container h3 {
+    color: #d11d5d;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 20px;
+}
+.music-container iframe {
+    border-radius: 10px;
+    width: 100%;
+    max-width: 560px;
+    
+}
+</style>
